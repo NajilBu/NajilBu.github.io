@@ -55,6 +55,14 @@ nav a:hover, nav a:focus-visible {
     background: #e8e8e8;
 }
 
+nav a.is-active {
+    background: #222;
+    color: white;
+}
+
+.nav-toggle { display: none; }
+.nav-brand { display: none; }
+
 section {
     min-height: 100vh;
     padding: 120px 24px 80px;
@@ -568,9 +576,81 @@ section h2 {
 }
 
 @media (max-width: 600px) {
-    nav { min-height: 72px; }
-    nav ul { gap: 0 6px; }
-    nav a { padding: 5px; font-size: .88rem; }
+    #portfolio-nav {
+        justify-content: space-between;
+        min-height: 64px;
+        padding: 8px 14px;
+    }
+    #portfolio-nav .nav-brand {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        min-width: 0;
+        padding: 5px;
+        font-weight: bold;
+    }
+    .nav-brand img {
+        width: 34px;
+        height: 34px;
+        flex: none;
+        border-radius: 7px;
+        object-fit: cover;
+    }
+    .nav-brand span {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    #portfolio-nav .nav-toggle {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 42px;
+        padding: 8px 12px;
+        border: 0;
+        border-radius: 7px;
+        background: #222;
+        color: white;
+        font: inherit;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .nav-toggle-icon,
+    .nav-toggle-icon::before,
+    .nav-toggle-icon::after {
+        display: block;
+        width: 18px;
+        height: 2px;
+        border-radius: 2px;
+        background: currentColor;
+        transition: transform .2s ease, opacity .2s ease;
+    }
+    .nav-toggle-icon { position: relative; }
+    .nav-toggle-icon::before, .nav-toggle-icon::after { content: ""; position: absolute; left: 0; }
+    .nav-toggle-icon::before { top: -6px; }
+    .nav-toggle-icon::after { top: 6px; }
+    #portfolio-nav.menu-open .nav-toggle-icon { background: transparent; }
+    #portfolio-nav.menu-open .nav-toggle-icon::before { transform: translateY(6px) rotate(45deg); }
+    #portfolio-nav.menu-open .nav-toggle-icon::after { transform: translateY(-6px) rotate(-45deg); }
+    #portfolio-nav ul {
+        position: absolute;
+        top: calc(100% + 8px);
+        right: 14px;
+        display: grid;
+        width: min(250px, calc(100vw - 36px));
+        gap: 4px;
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        background: white;
+        box-shadow: 0 14px 35px rgba(0, 0, 0, .16);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px);
+        transition: opacity .2s ease, transform .2s ease, visibility .2s;
+    }
+    #portfolio-nav.menu-open ul { opacity: 1; visibility: visible; transform: translateY(0); }
+    #portfolio-nav a { padding: 10px 12px; font-size: 1rem; }
     section { padding: 120px 18px 60px; scroll-margin-top: 80px; }
     .section-heading { align-items: center; }
     .section-heading p { font-size: .9rem; }
@@ -582,7 +662,14 @@ section h2 {
     .about-photo-frame { width: min(100%, 260px); margin: 0 auto; }
 }
 
+@media (max-width: 350px) {
+    #portfolio-nav .nav-brand { gap: 6px; font-size: .88rem; }
+    .nav-brand img { width: 30px; height: 30px; }
+    #portfolio-nav .nav-toggle { gap: 7px; padding-inline: 10px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .project-card { transition: none; }
+    .nav-toggle-icon, .nav-toggle-icon::before, .nav-toggle-icon::after, #portfolio-nav ul { transition: none; }
 }

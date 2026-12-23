@@ -15,14 +15,20 @@
     <meta name="twitter:image" content="https://najilbu.github.io/SOURCES/pxArt.png">
     <title>Najil Bumacod</title>
     <link rel="icon" href="SOURCES/pxArt.png" type="image/png">
-    <link rel="stylesheet" href="B_Project/theformat.css?v=21">
+    <link rel="stylesheet" href="B_Project/theformat.css?v=23">
     <link rel="stylesheet" href="B_Project/library.css?v=2">
     <script>if (location.hash === '#library') document.documentElement.classList.add('initial-library');</script>
 </head>
 <body>
     <div id="portfolio-view">
     <nav id="portfolio-nav" aria-label="Main navigation">
-        <ul>
+        <a class="nav-brand" href="#hero" aria-label="Najil Bumacod — Home">
+            <img src="SOURCES/pxArt.png" alt=""><span>Najil Bumacod</span>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="portfolio-menu">
+            <span>Menu</span><span class="nav-toggle-icon" aria-hidden="true"></span>
+        </button>
+        <ul id="portfolio-menu">
             <li><a href="#hero">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
@@ -273,31 +279,6 @@
             </div>
         </div>
 
-        <!-- <div class="container" id="py_comvis">
-            <h2>Computer Vision</h2>
-            <div>
-                <h3>Smaller</h3>
-                <ol>
-                    <li><a href="Python/html/opencam.html" target="_blank"> Webcam</a></li>
-                    <li><a href="facerecog/public/webcam.html" target="_blank">Functional Webcam</a></li>
-                    <li><a href="facerecog/public/detection.html" target="_blank">Face Detection</a></li>
-                    <li><a href="facerecog/public/recognition.html" target="_blank">Face Recognition</a></li>
-                    <li><a href="facerecog/public/detect_cam.html" target="_blank">Face Detection with Webcam</a></li>
-                    <li><a href="facerecog/public/recog_cam.html" target="_blank">Face Recognition with Webcam</a></li>
-                    <li><a href="facerecog/public/recog_cam_multi.html" target="_blank">Face Recognition with Webcam
-                            (Multiple)</a></li>
-                    <li><a href="facerecog/public/face_encode.html" target="_blank">Face Encoding with
-                            Webcam(picture/folder)</a></li>
-                    <li><a href="facerecog/public/face_encode_db.html" target="_blank">Face Encoding with
-                            Webcam(vector/db) Multiple</a></li>
-                    <li><a href="facerecog/public/face_recog_db.html" target="_blank">Face Recognition with
-                            Webcam(vector/db) Multiple</a></li>
-
-
-                </ol>
-            </div>
-        </div> -->
-
         <div class="container" id="b_proj">
             <h2>Projects</h2>
             <div>
@@ -355,6 +336,44 @@
     </dialog>
 
     <script>
+        const portfolioNav = document.getElementById('portfolio-nav');
+        const navToggle = document.getElementById('nav-toggle');
+        const navBrand = portfolioNav.querySelector('.nav-brand');
+        const portfolioMenu = document.getElementById('portfolio-menu');
+        const portfolioLinks = [...portfolioMenu.querySelectorAll('a')];
+        const portfolioSections = portfolioLinks.map((link) => document.querySelector(link.getAttribute('href')));
+        const setMenuOpen = (open) => {
+            portfolioNav.classList.toggle('menu-open', open);
+            navToggle.setAttribute('aria-expanded', String(open));
+        };
+        navToggle.addEventListener('click', () => setMenuOpen(navToggle.getAttribute('aria-expanded') !== 'true'));
+        portfolioLinks.forEach((link) => link.addEventListener('click', () => setMenuOpen(false)));
+        navBrand.addEventListener('click', () => setMenuOpen(false));
+        document.addEventListener('click', (event) => {
+            if (!portfolioNav.contains(event.target)) setMenuOpen(false);
+        });
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                setMenuOpen(false);
+                navToggle.focus();
+            }
+        });
+        const setActiveSection = (sectionId) => {
+            portfolioLinks.forEach((link) => {
+                const active = link.getAttribute('href') === `#${sectionId}`;
+                link.classList.toggle('is-active', active);
+                if (active) link.setAttribute('aria-current', 'page');
+                else link.removeAttribute('aria-current');
+            });
+        };
+        const sectionObserver = new IntersectionObserver((entries) => {
+            const visible = entries.filter((entry) => entry.isIntersecting)
+                .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+            if (visible) setActiveSection(visible.target.id);
+        }, { rootMargin: '-30% 0px -55%', threshold: [0, .1, .25, .5] });
+        portfolioSections.forEach((section) => sectionObserver.observe(section));
+        setActiveSection((location.hash && portfolioSections.some((section) => `#${section.id}` === location.hash)) ? location.hash.slice(1) : 'hero');
+
         const aboutPhotoFrame = document.querySelector('.about-photo-frame');
         let photoTouchId = null;
         let photoReleaseTimer = 0;
