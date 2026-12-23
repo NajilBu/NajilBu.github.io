@@ -23,6 +23,9 @@
 
     <p id="stringResult"></p>
 
+
+    <p id="Name"></p>
+
     <div
         style="background-color: #f4f4f4; padding: 15px; border-radius: 5px; border: 2.5px solid #ccc; display: inline-block; text-align: left; margin-top: 20px; font-size: 0.8em;">
         <strong>String Slice Code:</strong><br>
@@ -36,8 +39,9 @@
     <script>
         const stringInput = document.getElementById("stringInput");
         const raw = document.getElementById("raw");
+        const result = document.getElementById("stringResult")
+        const name = document.getElementById("Name");
 
-        const stringResult = document.getElementById("stringResult");
 
         stringInput.addEventListener("input", () => {
             let string = stringInput.value;
@@ -47,11 +51,12 @@
             let EndOf = string.slice(1);
             raw.textContent = StartOf + " " + EndOf;
 
+            let Fname = string.slice(0, string.indexOf(" "))
 
             let formattedString = StartOf + EndOf;
             result = formattedString;
 
-
+            name.textContent = Fname;
             stringResult.textContent = result;
         });
     </script>

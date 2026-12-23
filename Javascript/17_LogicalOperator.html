@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logical Operators</title>
+</head>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        font-size: 1.5em;
+    }
+</style>
+
+<body>
+
+    <h3 id="logic">AND</h3>
+    <h4 id="and"></h4>
+    <h3 id="logic">OR</h3>
+    <h4 id="or"></h4>
+    <h3 id="logic">NOT</h3>
+    <h4 id="not"></h4>
+    <div
+        style="background-color: #f4f4f4; padding: 15px; border-radius: 5px; border: 2.5px solid #ccc; display: inline-block; text-align: left; margin-top: 20px; font-size: 0.8em;">
+        <strong>Logical Operators:</strong><br>
+        <pre><code>
+        And == && tt = t
+        Or == ||  tf = t
+        Not == !  t = f
+        
+         const temp = 25;
+        let and = document.getElementById("and");
+        and.textContent = temp >= 20 && temp <= 30 ? "The weather is nice today" : "The weather is not nice today";
+
+        let or = document.getElementById("or");
+        or.textContent = temp < 20 || temp > 30 ? "The weather is not nice today" : "The weather is nice today";        
+
+        let not = document.getElementById("not");
+        not.textContent = !(false) ? "The weather is not nice today" : "The weather is nice today"; 
+
+        </code></pre>
+    </div>
+    
+
+    <script>
+        const temp = 25;
+        let and = document.getElementById("and");
+        and.textContent = temp >= 20 && temp <= 30 ? "The weather is nice today" : "The weather is not nice today";
+
+        let or = document.getElementById("or");
+        or.textContent = temp < 20 || temp > 30 ? "The weather is not nice today" : "The weather is nice today";        
+
+        let not = document.getElementById("not");
+        not.textContent = !(false) ? "The weather is not nice today" : "The weather is nice today"; 
+
+    </script>
+</body>
+</html>

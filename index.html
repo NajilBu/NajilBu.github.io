@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +8,8 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://najilbu.github.io/">
     <meta property="og:title" content="Najil Bumacod">
-    <meta property="og:description" content="Browser tools, interactive practice pages, and a multiplayer Windows game by Najil Bumacod.">
+    <meta property="og:description"
+        content="Browser tools, interactive practice pages, and a multiplayer Windows game by Najil Bumacod.">
     <meta property="og:image" content="https://najilbu.github.io/SOURCES/pxArt.png">
     <meta property="og:image:width" content="379">
     <meta property="og:image:height" content="367">
@@ -16,168 +18,214 @@
     <title>Najil Bumacod</title>
     <link rel="icon" href="SOURCES/pxArt.png" type="image/png">
     <link rel="stylesheet" href="B_Project/theformat.css?v=23">
-    <link rel="stylesheet" href="B_Project/library.css?v=2">
+    <link rel="stylesheet" href="B_Project/library.css?v=3">
     <script>if (location.hash === '#library') document.documentElement.classList.add('initial-library');</script>
 </head>
+
 <body>
     <div id="portfolio-view">
-    <nav id="portfolio-nav" aria-label="Main navigation">
-        <a class="nav-brand" href="#hero" aria-label="Najil Bumacod — Home">
-            <img src="SOURCES/pxArt.png" alt=""><span>Najil Bumacod</span>
-        </a>
-        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="portfolio-menu">
-            <span>Menu</span><span class="nav-toggle-icon" aria-hidden="true"></span>
-        </button>
-        <ul id="portfolio-menu">
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+        <nav id="portfolio-nav" aria-label="Main navigation">
+            <a class="nav-brand" href="#hero" aria-label="Najil Bumacod — Home">
+                <img src="SOURCES/pxArt.png" alt=""><span>Najil Bumacod</span>
+            </a>
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false"
+                aria-controls="portfolio-menu">
+                <span>Menu</span><span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+            <ul id="portfolio-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
 
-    <main>
-        <section id="hero" class="hero">
-            <p class="eyebrow">Hello, I'm Najil Bumacod</p>
-            <h1>I build browser tools and a Windows grid game.</h1>
-            <p>Explore browser-based tools, interactive practice pages, and a multiplayer Windows game, along with the smaller experiments I build while learning web development.</p>
-            <a class="hero-link" href="#projects">Explore projects</a>
-        </section>
+        <main>
+            <section id="hero" class="hero">
+                <p class="eyebrow">Hello, I'm Najil Bumacod</p>
+                <h1>I build browser tools and a Windows grid game.</h1>
+                <p>Explore browser-based tools, interactive practice pages, and a multiplayer Windows game, along with
+                    the smaller experiments I build while learning web development.</p>
+                <a class="hero-link" href="#projects">Explore projects</a>
+            </section>
 
-        <section id="about" class="about">
-            <h2>About Me</h2>
-            <div class="about-layout">
-                <div class="about-copy">
-                    <p>I'm learning web development by making practical tools and trying new ideas in code. This portfolio brings together my larger projects and the smaller exercises I use to practice.</p>
-                    <p>My work includes interactive pages, browser features, and a note-taking app. I keep building and improving them as I learn.</p>
-                </div>
-                <div class="about-photo-frame">
-                    <img class="about-photo" src="SOURCES/najil-portrait.jpg" alt="Portrait of Najil Bumacod" loading="lazy" draggable="false">
-                    <img class="about-photo about-photo--hover" src="SOURCES/najil-portrait-hover.jpg" alt="" aria-hidden="true" loading="lazy" draggable="false">
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="skills">
-            <h2>What I Work With</h2>
-            <div class="skill-grid">
-                <div class="skill-item">
-                    <h3>HTML &amp; CSS</h3>
-                    <p>Page structure, layouts, and responsive styling.</p>
-                </div>
-                <div class="skill-item">
-                    <h3>JavaScript</h3>
-                    <p>Interactive pages and browser-based tools.</p>
-                </div>
-                <div class="skill-item">
-                    <h3>Browser APIs</h3>
-                    <p>Experiments with cameras, images, and page interactions.</p>
-                </div>
-                <div class="skill-item">
-                    <h3>Node.js</h3>
-                    <p>Server-side practice for larger projects.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="projects">
-            <div class="section-heading">
-                <div>
-                    <h2>My Projects</h2>
-                    <p>Drag sideways or swipe to browse two rows of projects. Select a card to learn more.</p>
-                </div>
-            </div>
-            <div class="project-shell" id="project-shell">
-            <div class="project-viewport" id="project-viewport" aria-label="Projects. Drag, swipe, or use left and right arrow keys to browse." tabindex="0">
-                <div class="project-grid">
-                    <div class="project-column">
-                    <button type="button" class="project-card" data-href="#library" data-view="library" data-gallery="library" data-description="A collection of hands-on web lessons and small interactive projects.">
-                        <div class="project-media project-media--library">
-                            <img src="SOURCES/project-screenshots/library-overview.png" alt="" loading="lazy">
-                        </div>
-                        <div class="project-content">
-                            <span class="project-status">Available</span>
-                            <h3>Practice Library</h3>
-                            <p>My HTML, JavaScript, and project practice pages.</p>
-                        </div>
-                    </button>
-                    <button type="button" class="project-card" data-href="B_Project/Note_Taking/note.html" data-gallery="notes" data-description="A browser app for writing, editing, and organizing personal notes.">
-                        <div class="project-media project-media--notes">
-                            <img src="SOURCES/project-screenshots/notes-dark.png" alt="" loading="lazy">
-                        </div>
-                        <div class="project-content">
-                            <span class="project-status">Available</span>
-                            <h3>Note Taker</h3>
-                            <p>Create and organize notes in the browser.</p>
-                        </div>
-                    </button>
+            <section id="about" class="about">
+                <h2>About Me</h2>
+                <div class="about-layout">
+                    <div class="about-copy">
+                        <p>I'm learning web development by making practical tools and trying new ideas in code. This
+                            portfolio brings together my larger projects and the smaller exercises I use to practice.
+                        </p>
+                        <p>My work includes interactive pages, browser features, and a note-taking app. I keep building
+                            and improving them as I learn.</p>
                     </div>
-                    <div class="project-column">
-                    <button type="button" class="project-card" data-download="https://github.com/NajilBu/CTF_Project/releases/download/v1.0.1/GridExplorer.exe" data-gallery="grid" data-description="A multiplayer Windows grid game built around exploration and hidden flags.">
-                        <div class="project-media project-media--ctf"><img src="SOURCES/project-screenshots/grid-menu.png" alt="" loading="lazy"></div>
-                        <div class="project-content">
-                            <span class="project-status">Windows download</span>
-                            <h3>Grid Explorer (CTF)</h3>
-                            <p>A Python multiplayer grid game with hidden flags.</p>
-                        </div>
-                    </button>
-                    <button type="button" class="project-card" data-description="A planned tool for writing down things to buy and keeping a market list organized. The idea is to make everyday shopping easier to track.">
-                        <div class="project-media project-media--market" aria-hidden="true">ML</div>
-                        <div class="project-content">
-                            <span class="project-status project-status--planned">Planned</span>
-                            <h3>Market List</h3>
-                            <p>A planned tool for keeping track of market items.</p>
-                        </div>
-                    </button>
-                    </div>
-                    <div class="project-column">
-                    <button type="button" class="project-card" data-description="An early project concept from my big projects list. Its purpose and features are still being defined, so this card will grow as the idea becomes clearer.">
-                        <div class="project-media project-media--call" aria-hidden="true">CD</div>
-                        <div class="project-content">
-                            <span class="project-status project-status--planned">Planned</span>
-                            <h3>Call for Disab</h3>
-                            <p>A project idea from my big projects list.</p>
-                        </div>
-                    </button>
-                    <button type="button" class="project-card" data-description="A planned reminder tool for keeping important tasks and life updates in view. I want it to make it easier to remember what needs attention.">
-                        <div class="project-media project-media--life" aria-hidden="true">LN</div>
-                        <div class="project-content">
-                            <span class="project-status project-status--planned">Planned</span>
-                            <h3>Life Notification</h3>
-                            <p>A planned project for useful life reminders.</p>
-                        </div>
-                    </button>
-                    </div>
-                    <div class="project-column">
-                    <button type="button" class="project-card" data-description="A planned browser version of the classic Snake and Ladder board game. The goal is a simple, interactive game that people can play on the web.">
-                        <div class="project-media project-media--game" aria-hidden="true">SL</div>
-                        <div class="project-content">
-                            <span class="project-status project-status--planned">Planned</span>
-                            <h3>Snake and Ladder</h3>
-                            <p>A planned browser version of the board game.</p>
-                        </div>
-                    </button>
+                    <div class="about-photo-frame">
+                        <img class="about-photo" src="SOURCES/najil-portrait.jpg" alt="Portrait of Najil Bumacod"
+                            loading="lazy" draggable="false">
+                        <img class="about-photo about-photo--hover" src="SOURCES/najil-portrait-hover.jpg" alt=""
+                            aria-hidden="true" loading="lazy" draggable="false">
                     </div>
                 </div>
-            </div>
-            </div>
-            <div class="project-navigation"><span>Drag, swipe, or use ← → to browse</span><div class="project-progress" role="progressbar" aria-label="Project carousel position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="project-progress-fill"></span></div></div>
-        </section>
+            </section>
 
-        <section id="contact" class="contact">
-            <div class="contact-info">
-                <h2>Get in Touch</h2>
-                <p>Have a question about a project or want to connect? You can reach me here.</p>
-                <div class="contact-methods">
-                    <a href="mailto:najilbumacod12@gmail.com"><span>Email</span><strong>najilbumacod12@gmail.com</strong></a>
-                    <a href="tel:+639159018444"><span>Phone</span><strong>09159018444</strong></a>
-                    <div><span>Facebook</span><strong>Najil Bumacod</strong></div>
+            <section id="skills" class="skills">
+                <h2>What I Work With</h2>
+                <div class="skill-grid">
+                    <div class="skill-item">
+                        <h3>HTML &amp; CSS</h3>
+                        <p>Page structure, layouts, and responsive styling.</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>JavaScript</h3>
+                        <p>Interactive pages and browser-based tools.</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>Browser APIs</h3>
+                        <p>Experiments with cameras, images, and page interactions.</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>Node.js</h3>
+                        <p>Server-side practice for larger projects.</p>
+                    </div>
                 </div>
-                <a class="contact-link" href="https://github.com/NajilBu" target="_blank" rel="noopener noreferrer">View my GitHub projects</a>
-            </div>
-        </section>
-    </main>
+            </section>
+
+            <section id="projects" class="projects">
+                <div class="section-heading">
+                    <div>
+                        <h2>My Projects</h2>
+                        <p>Drag sideways or swipe to browse two rows of projects. Select a card to learn more.</p>
+                    </div>
+                    <div class="project-filters" role="group" aria-label="Filter projects">
+                        <button type="button" class="project-filter is-active" data-project-filter="available"
+                            aria-pressed="true">Available</button>
+                        <button type="button" class="project-filter" data-project-filter="planned"
+                            aria-pressed="false">Planned</button>
+                    </div>
+                </div>
+                <div class="project-shell" id="project-shell">
+                    <div class="project-viewport" id="project-viewport"
+                        aria-label="Projects. Drag, swipe, or use left and right arrow keys to browse." tabindex="0">
+                        <div class="project-grid">
+                            <div class="project-column">
+                                <button type="button" class="project-card" id="project-card-library"
+                                    data-status="available" data-href="#library" data-view="library"
+                                    data-gallery="library"
+                                    data-description="A collection of hands-on web lessons and small interactive projects.">
+                                    <div class="project-media project-media--library">
+                                        <img src="SOURCES/project-screenshots/library-overview.png" alt=""
+                                            loading="lazy">
+                                    </div>
+                                    <div class="project-content">
+                                        <span class="project-status">Available</span>
+                                        <h3>Practice Library</h3>
+                                        <p>My HTML, JavaScript, and project practice pages.</p>
+                                    </div>
+                                </button>
+                                <button type="button" class="project-card" id="project-card-notes"
+                                    data-status="available" data-href="B_Project/Note_Taking/note.html"
+                                    data-gallery="notes"
+                                    data-description="A browser app for writing, editing, and organizing personal notes.">
+                                    <div class="project-media project-media--notes">
+                                        <img src="SOURCES/project-screenshots/notes-dark.png" alt="" loading="lazy">
+                                    </div>
+                                    <div class="project-content">
+                                        <span class="project-status">Available</span>
+                                        <h3>Note Taker</h3>
+                                        <p>Create and organize notes in the browser.</p>
+                                    </div>
+                                </button>
+                            </div>
+                            <div class="project-column">
+                                <button type="button" class="project-card" id="project-card-grid"
+                                    data-status="available"
+                                    data-download="https://github.com/NajilBu/CTF_Project/releases/download/v1.0.1/GridExplorer.exe"
+                                    data-gallery="grid"
+                                    data-description="A multiplayer Windows grid game built around exploration and hidden flags.">
+                                    <div class="project-media project-media--ctf"><img
+                                            src="SOURCES/project-screenshots/grid-menu.png" alt="" loading="lazy"></div>
+                                    <div class="project-content">
+                                        <span class="project-status">Windows download</span>
+                                        <h3>Grid Explorer (CTF)</h3>
+                                        <p>A Python multiplayer grid game with hidden flags.</p>
+                                    </div>
+                                </button>
+                                <button type="button" class="project-card" data-status="planned"
+                                    data-description="A planned tool for writing down things to buy and keeping a market list organized. The idea is to make everyday shopping easier to track.">
+                                    <div class="project-media project-media--market" aria-hidden="true">ML</div>
+                                    <div class="project-content">
+                                        <span class="project-status project-status--planned">Planned</span>
+                                        <h3>Market List</h3>
+                                        <p>A planned tool for keeping track of market items.</p>
+                                    </div>
+                                </button>
+                            </div>
+                            <div class="project-column">
+                                <button type="button" class="project-card" data-status="planned"
+                                    data-description="An early project concept from my big projects list. Its purpose and features are still being defined, so this card will grow as the idea becomes clearer.">
+                                    <div class="project-media project-media--call" aria-hidden="true">CD</div>
+                                    <div class="project-content">
+                                        <span class="project-status project-status--planned">Planned</span>
+                                        <h3>Call for Disab</h3>
+                                        <p>A project idea from my big projects list.</p>
+                                    </div>
+                                </button>
+                                <button type="button" class="project-card" data-status="planned"
+                                    data-description="A planned reminder tool for keeping important tasks and life updates in view. I want it to make it easier to remember what needs attention.">
+                                    <div class="project-media project-media--life" aria-hidden="true">LN</div>
+                                    <div class="project-content">
+                                        <span class="project-status project-status--planned">Planned</span>
+                                        <h3>Life Notification</h3>
+                                        <p>A planned project for useful life reminders.</p>
+                                    </div>
+                                </button>
+                            </div>
+                            <div class="project-column">
+                                <button type="button" class="project-card" data-status="planned"
+                                    data-description="A planned browser version of the classic Snake and Ladder board game. The goal is a simple, interactive game that people can play on the web.">
+                                    <div class="project-media project-media--game" aria-hidden="true">SL</div>
+                                    <div class="project-content">
+                                        <span class="project-status project-status--planned">Planned</span>
+                                        <h3>Snake and Ladder</h3>
+                                        <p>A planned browser version of the board game.</p>
+                                    </div>
+                                </button>
+                                <button type="button" class="project-card" data-status="planned" data-gallery="war"
+                                    data-description="A planned Python game about competing shapes, with battles, movement, and a simple strategy-focused ruleset to be developed.">
+                                    <div class="project-media project-media--war" aria-hidden="true">WS</div>
+                                    <div class="project-content">
+                                        <span class="project-status project-status--planned">Planned</span>
+                                        <h3>War of the Shape</h3>
+                                        <p>A planned Python game about battling shapes.</p>
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-navigation"><span>Drag, swipe, or use ← → to browse</span>
+                    <div class="project-progress" role="progressbar" aria-label="Project carousel position"
+                        aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="project-progress-fill"></span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="contact">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Have a question about a project or want to connect? You can reach me here.</p>
+                    <div class="contact-methods">
+                        <a
+                            href="mailto:najilbumacod12@gmail.com"><span>Email</span><strong>najilbumacod12@gmail.com</strong></a>
+                        <a href="tel:+639159018444"><span>Phone</span><strong>09159018444</strong></a>
+                        <div><span>Facebook</span><strong>Najil Bumacod</strong></div>
+                    </div>
+                    <a class="contact-link" href="https://github.com/NajilBu" target="_blank"
+                        rel="noopener noreferrer">View my GitHub projects</a>
+                </div>
+            </section>
+        </main>
     </div>
 
     <div id="library-view" hidden>
@@ -185,124 +233,147 @@
             <span class="nav-name">Najil Bumacod</span>
             <a class="nav-back" href="#projects">Back to Portfolio</a>
         </nav>
-    <header class="library-hero">
-        <p class="eyebrow">Explore my work</p>
-        <h1>Practice Library</h1>
-        <p>HTML, JavaScript, and small projects collected as I learn and build.</p>
-    </header>
-    <main class="library-main">
-        <div class="container" id="html">
-            <h2>HTML</h2>
-            <div>
-                <h3>Tutorial</h3>
-                <ol>
-                    <li><a href="HTML/1_audio.html" target="_blank">Audio</a></li>
-                    <li><a href="HTML/2_favicon.html" target="_blank">Icon Image</a></li>
-                    <li><a href="HTML/3_fonty.html" target="_blank">Fonty</a></li>
-                    <li><a href="HTML/4_form.html" target="_blank">Form</a></li>
-                    <li><a href="HTML/5_formating.html" target="_blank">Formating</a></li>
-                    <li><a href="HTML/6_headfoot.html" target="_blank">Headfoot</a></li>
-                    <li><a href="HTML/7_hyperlink.html" target="_blank">Hyperlink</a></li>
-                    <li><a href="HTML/8_images.html" target="_blank">IMAGES</a></li>
-                    <li><a href="HTML/9_list.html" target="_blank">List</a></li>
-                    <li><a href="HTML/10_pagination.html" target="_blank">Pagination</a></li>
-                    <li><a href="HTML/11_position.html" target="_blank">Position</a></li>
-                    <li><a href="HTML/12_print.html" target="_blank">This is the title</a></li>
-                    <li><a href="HTML/13_pseudoclas.html" target="_blank">Pseudoclas</a></li>
-                    <li><a href="HTML/14_span.html" target="_blank">Span</a></li>
-                    <li><a href="HTML/15_tables.html" target="_blank">Tables</a></li>
-                    <li><a href="HTML/16_trycss.html" target="_blank">Trycss</a></li>
-                    <li><a href="HTML/17_Videos.html" target="_blank">Video</a></li>
-                    <li><a href="HTML/18_wnh.html" target="_blank">Wnh</a></li>
-                    <li><a href="HTML/19_dropdown.html" target="_blank">Dropdown</a></li>
-                    <li><a href="HTML/20_NaviBar.html" target="_blank">Navibar</a></li>
-                    <li><a href="HTML/21_Layout.html" target="_blank">Web Layout</a></li>
-                    <li><a href="HTML/22_Imagegal.html" target="_blank">Image Gallery</a></li>
-                    <li><a href="HTML/23_flexboxes.html" target="_blank">Boxes that flex</a></li>
-                    <li><a href="HTML/24_transform.html" target="_blank">Transformer</a></li>
-                    <li><a href="HTML/25_anima.html" target="_blank">Animation</a></li>
-                </ol>
+        <header class="library-hero">
+            <p class="eyebrow">Explore my work</p>
+            <h1>Practice Library</h1>
+            <p>HTML, JavaScript, and small projects collected as I learn and build.</p>
+        </header>
+        <main class="library-main">
+            <div class="container" id="html">
+                <h2>HTML</h2>
+                <div>
+                    <h3>Tutorial</h3>
+                    <ol>
+                        <li><a href="HTML/1_audio.html" target="_blank">Audio</a></li>
+                        <li><a href="HTML/2_favicon.html" target="_blank">Icon Image</a></li>
+                        <li><a href="HTML/3_fonty.html" target="_blank">Fonty</a></li>
+                        <li><a href="HTML/4_form.html" target="_blank">Form</a></li>
+                        <li><a href="HTML/5_formating.html" target="_blank">Formating</a></li>
+                        <li><a href="HTML/6_headfoot.html" target="_blank">Headfoot</a></li>
+                        <li><a href="HTML/7_hyperlink.html" target="_blank">Hyperlink</a></li>
+                        <li><a href="HTML/8_images.html" target="_blank">IMAGES</a></li>
+                        <li><a href="HTML/9_list.html" target="_blank">List</a></li>
+                        <li><a href="HTML/10_pagination.html" target="_blank">Pagination</a></li>
+                        <li><a href="HTML/11_position.html" target="_blank">Position</a></li>
+                        <li><a href="HTML/12_print.html" target="_blank">This is the title</a></li>
+                        <li><a href="HTML/13_pseudoclas.html" target="_blank">Pseudoclas</a></li>
+                        <li><a href="HTML/14_span.html" target="_blank">Span</a></li>
+                        <li><a href="HTML/15_tables.html" target="_blank">Tables</a></li>
+                        <li><a href="HTML/16_trycss.html" target="_blank">Trycss</a></li>
+                        <li><a href="HTML/17_Videos.html" target="_blank">Video</a></li>
+                        <li><a href="HTML/18_wnh.html" target="_blank">Wnh</a></li>
+                        <li><a href="HTML/19_dropdown.html" target="_blank">Dropdown</a></li>
+                        <li><a href="HTML/20_NaviBar.html" target="_blank">Navibar</a></li>
+                        <li><a href="HTML/21_Layout.html" target="_blank">Web Layout</a></li>
+                        <li><a href="HTML/22_Imagegal.html" target="_blank">Image Gallery</a></li>
+                        <li><a href="HTML/23_flexboxes.html" target="_blank">Boxes that flex</a></li>
+                        <li><a href="HTML/24_transform.html" target="_blank">Transformer</a></li>
+                        <li><a href="HTML/25_anima.html" target="_blank">Animation</a></li>
+                    </ol>
+                </div>
+
+
+            </div>
+            <div class="container" id="js">
+                <h2>JAVASCRIPT</h2>
+                <div>
+                    <h3>Tutorial</h3>
+                    <ol>
+                        <li><a href="Javascript/1_intro.html" target="_blank">Start</a></li>
+                        <li><a href="Javascript/2_variable.html" target="_blank">Variable</a></li>
+                        <li><a href="Javascript/3_arithmetric.html" target="_blank">arithmetric</a></li>
+                        <li><a href="Javascript/4_input.html" target="_blank">User input</a></li>
+                        <li><a href="Javascript/5_conversion.html" target="_blank">Datatype conversion</a></li>
+                        <li><a href="Javascript/6_constant.html" target="_blank">Constants</a></li>
+                        <li><a href="Javascript/7_counter.html" target="_blank">Counter</a></li>
+                        <li><a href="Javascript/8_Mathy.html" target="_blank">Math</a></li>
+                        <li><a href="Javascript/9_random.html" target="_blank">Randomizer</a></li>
+                        <li><a href="Javascript/10_ifstate.html" target="_blank">If statement</a></li>
+                        <li><a href="Javascript/11_Checked.html" target="_blank">Checked</a></li>
+                        <li><a href="Javascript/12_ternary.html" target="_blank">Ternary</a></li>
+                        <li><a href="Javascript/13_Switch.html" target="_blank">Switch</a></li>
+                        <li><a href="Javascript/14_stringMeth.html" target="_blank">String Methods</a></li>
+                        <li><a href="Javascript/15_stringslice.html" target="_blank">String slice</a></li>
+                        <li><a href="Javascript/16_MethodChain.html" target="_blank">Method Chaining</a></li>
+                        <li><a href="Javascript/17_LogicalOperator.html" target="_blank">Logical Operators</a></li>
+                    </ol>
+                </div>
+
             </div>
 
+            <div class="container" id="React">
+                <h2>React</h2>
 
-        </div>
-        <div class="container" id="js">
-            <h2>JAVASCRIPT</h2>
-            <div>
-                <h3>Tutorial</h3>
-                <ol>
-                    <li><a href="Javascript/1_intro.html" target="_blank">Start</a></li>
-                    <li><a href="Javascript/2_variable.html" target="_blank">Variable</a></li>
-                    <li><a href="Javascript/3_arithmetric.html" target="_blank">arithmetric</a></li>
-                    <li><a href="Javascript/4_input.html" target="_blank">User input</a></li>
-                    <li><a href="Javascript/5_conversion.html" target="_blank">Datatype conversion</a></li>
-                    <li><a href="Javascript/6_constant.html" target="_blank">Constants</a></li>
-                    <li><a href="Javascript/7_counter.html" target="_blank">Counter</a></li>
-                    <li><a href="Javascript/8_Mathy.html" target="_blank">Math</a></li>
-                    <li><a href="Javascript/9_random.html" target="_blank">Randomizer</a></li>
-                    <li><a href="Javascript/10_ifstate.html" target="_blank">If statement</a></li>
-                    <li><a href="Javascript/11_Checked.html" target="_blank">Checked</a></li>
-                    <li><a href="Javascript/12_ternary.html" target="_blank">Ternary</a></li>
-                    <li><a href="Javascript/13_Switch.html" target="_blank">Switch</a></li>
-                    <li><a href="Javascript/14_stringMeth.html" target="_blank">String Methods</a></li>
-                    <li><a href="Javascript/15_stringslice.html" target="_blank">String slice</a></li>
-                </ol>
+                <div>
+                    <h3>Tutorial</h3>
+                    <p class="empty-state">React exercises are coming soon.</p>
+                </div>
             </div>
 
-        </div>
+            <div class="container" id="s_proj">
+                <h2>Simple Projects</h2>
+                <div>
+                    <h3>Smaller</h3>
+                    <ol>
+                        <li><a href="S_Project/1_bouncing/1_bouncing.html" target="_blank">Circle Bouncing</a></li>
+                        <li><a href="S_Project/2_whole/2_whole.html" target="_blank">Misa website</a></li>
+                        <li><a href="S_Project/3_Practice1/3_Practice1.html" target="_blank">Mahh Page</a></li>
+                        <li><a href="S_Project/4_Dice/4_Dice.html" target="_blank">Roll Dice</a></li>
+                        <li><a href="S_Project/5_weblearn/5_weblearn.html" target="_blank">LearnHub</a></li>
+                        <li><a href="S_Project/6_scroll_up/6_scroll_up.html" target="_blank">Scroll up Animation</a>
+                        </li>
+                        <li><a href="S_Project/7_PopulateElem/7_PopulateElem.html" target="_blank">Populate div</a></li>
+                        <li><a href="S_Project/8_Takepic/8_Takepic.html" target="_blank">Take Picture</a></li>
+                        <li><a href="S_Project/9_galleryviewer/9_galleryviewer.html" target="_blank">Gallery Viewer</a>
+                        </li>
 
-        <div class="container" id="React">
-            <h2>React</h2>
-
-            <div>
-                <h3>Tutorial</h3>
-                <p class="empty-state">React exercises are coming soon.</p>
+                    </ol>
+                </div>
             </div>
-        </div>
 
-        <div class="container" id="s_proj">
-            <h2>Simple Projects</h2>
-            <div>
-                <h3>Smaller</h3>
-                <ol>
-                    <li><a href="S_Project/1_bouncing/1_bouncing.html" target="_blank">Circle Bouncing</a></li>
-                    <li><a href="S_Project/2_whole/2_whole.html" target="_blank">Misa website</a></li>
-                    <li><a href="S_Project/3_Practice1/3_Practice1.html" target="_blank">Mahh Page</a></li>
-                    <li><a href="S_Project/4_Dice/4_Dice.html" target="_blank">Roll Dice</a></li>
-                    <li><a href="S_Project/5_weblearn/5_weblearn.html" target="_blank">LearnHub</a></li>
-                    <li><a href="S_Project/6_scroll_up/6_scroll_up.html" target="_blank">Scroll up Animation</a></li>
-                    <li><a href="S_Project/7_PopulateElem/7_PopulateElem.html" target="_blank">Populate div</a></li>
-                    <li><a href="S_Project/8_Takepic/8_Takepic.html" target="_blank">Take Picture</a></li>
-                    <li><a href="S_Project/9_galleryviewer/9_galleryviewer.html" target="_blank">Gallery Viewer</a></li>
-
-                </ol>
+            <div class="container" id="b_proj">
+                <h2>Projects</h2>
+                <div>
+                    <h3>Full</h3>
+                    <ol>
+                        <li><button type="button" class="project-list-button"
+                                data-project-target="project-card-library"><span class="project-list-item">Practice
+                                    Library <span
+                                        class="project-badge project-badge--available">Available</span></span></button>
+                        </li>
+                        <li><button type="button" class="project-list-button"
+                                data-project-target="project-card-grid"><span class="project-list-item">Grid Explorer
+                                    (CTF) <span
+                                        class="project-badge project-badge--available">Available</span></span></button>
+                        </li>
+                        <li><span class="project-list-item">Market List <span
+                                    class="project-badge project-badge--planned">Planned</span></span></li>
+                        <li><span class="project-list-item">Call for Disab <span
+                                    class="project-badge project-badge--planned">Planned</span></span></li>
+                        <li><span class="project-list-item">Life Notification <span
+                                    class="project-badge project-badge--planned">Planned</span></span></li>
+                        <li><span class="project-list-item">Snake and Ladder <span
+                                    class="project-badge project-badge--planned">Planned</span></span></li>
+                        <li><button type="button" class="project-list-button"
+                                data-project-target="project-card-notes"><span class="project-list-item">Note Taker
+                                    <span
+                                        class="project-badge project-badge--available">Available</span></span></button>
+                        </li>
+                    </ol>
+                </div>
             </div>
-        </div>
 
-        <div class="container" id="b_proj">
-            <h2>Projects</h2>
-            <div>
-                <h3>Full</h3>
-                <ol>
-                    <li><span class="project-list-item">Practice Library <span class="project-badge project-badge--available">Available</span></span></li>
-                    <li><span class="project-list-item">Market List <span class="project-badge project-badge--planned">Planned</span></span></li>
-                    <li><span class="project-list-item">Call for Disab <span class="project-badge project-badge--planned">Planned</span></span></li>
-                    <li><span class="project-list-item">Life Notification <span class="project-badge project-badge--planned">Planned</span></span></li>
-                    <li><span class="project-list-item">Snake and Ladder <span class="project-badge project-badge--planned">Planned</span></span></li>
-                    <li><span class="project-list-item">Note Taker <span class="project-badge project-badge--available">Available</span></span></li>
-                </ol>
-            </div>
-        </div>
+        </main>
 
-    </main>
-
-    <footer class="library-footer">Made by Najil Bumacod</footer>
+        <footer class="library-footer">Made by Najil Bumacod</footer>
     </div>
 
-    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"
+        aria-describedby="dialog-description">
         <div class="dialog-top">
             <span class="project-status" id="dialog-status"></span>
-            <button type="button" class="dialog-close" id="dialog-close" aria-label="Close project details">&times;</button>
+            <button type="button" class="dialog-close" id="dialog-close"
+                aria-label="Close project details">&times;</button>
         </div>
         <div class="dialog-gallery" id="dialog-gallery" tabindex="0" aria-label="Project screenshot placeholders">
             <div class="dialog-slide" role="img" aria-label="Screenshot 1 coming soon">
@@ -319,19 +390,29 @@
             </div>
         </div>
         <div class="dialog-gallery-dots" aria-label="Choose screenshot">
-            <button type="button" class="dialog-gallery-dot" aria-label="Show screenshot 1" aria-current="false"></button>
-            <button type="button" class="dialog-gallery-dot" aria-label="Show screenshot 2" aria-current="true"></button>
-            <button type="button" class="dialog-gallery-dot" aria-label="Show screenshot 3" aria-current="false"></button>
+            <button type="button" class="dialog-gallery-dot" aria-label="Show screenshot 1"
+                aria-current="false"></button>
+            <button type="button" class="dialog-gallery-dot" aria-label="Show screenshot 2"
+                aria-current="true"></button>
+            <button type="button" class="dialog-gallery-dot" aria-label="Show screenshot 3"
+                aria-current="false"></button>
         </div>
         <h2 id="dialog-title"></h2>
         <p id="dialog-description"></p>
         <div class="dialog-details" id="dialog-details" hidden>
-            <div><h3>Purpose</h3><p id="dialog-purpose"></p></div>
-            <div><h3>Built with</h3><p id="dialog-built-with"></p></div>
+            <div>
+                <h3>Purpose</h3>
+                <p id="dialog-purpose"></p>
+            </div>
+            <div>
+                <h3>Built with</h3>
+                <p id="dialog-built-with"></p>
+            </div>
         </div>
         <div class="dialog-actions">
             <a class="dialog-open" id="dialog-open" target="_blank" rel="noopener noreferrer" hidden>Open Project</a>
-            <a class="dialog-open" id="dialog-download" target="_blank" rel="noopener noreferrer" hidden>Download for Windows</a>
+            <a class="dialog-open" id="dialog-download" target="_blank" rel="noopener noreferrer" hidden>Download for
+                Windows</a>
         </div>
     </dialog>
 
@@ -406,10 +487,65 @@
         aboutPhotoFrame.addEventListener('contextmenu', (event) => event.preventDefault());
         const projectViewport = document.getElementById('project-viewport');
         const projectColumns = [...document.querySelectorAll('.project-column')];
+        const projectFilterButtons = [...document.querySelectorAll('.project-filter')];
+        const projectCards = [...document.querySelectorAll('.project-card')];
         const projectShell = document.getElementById('project-shell');
         const projectProgress = document.querySelector('.project-progress');
         const projectProgressFill = document.getElementById('project-progress-fill');
         const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        let filterTransitionToken = 0;
+        const applyProjectFilter = (filter) => {
+            const transitionToken = ++filterTransitionToken;
+            projectFilterButtons.forEach((button) => {
+                const active = button.dataset.projectFilter === filter;
+                button.classList.toggle('is-active', active);
+                button.setAttribute('aria-pressed', String(active));
+            });
+            projectColumns.forEach((column) => { column.hidden = false; });
+            projectCards.forEach((card) => {
+                const shouldShow = card.dataset.status === filter;
+                card.classList.remove('filter-enter', 'filter-exit');
+                if (shouldShow) {
+                    card.hidden = false;
+                    if (!reducedMotion.matches) {
+                        card.style.setProperty('--filter-delay', `${projectCards.indexOf(card) * 55}ms`);
+                        card.classList.add('filter-enter');
+                        setTimeout(() => {
+                            if (transitionToken !== filterTransitionToken) return;
+                            card.classList.remove('filter-enter');
+                            card.style.removeProperty('--filter-delay');
+                        }, 560 + projectCards.indexOf(card) * 55);
+                    }
+                } else if (!card.hidden) {
+                    if (reducedMotion.matches) {
+                        card.hidden = true;
+                    } else {
+                        card.classList.add('filter-exit');
+                        setTimeout(() => {
+                            if (transitionToken !== filterTransitionToken) return;
+                            card.hidden = true;
+                            card.classList.remove('filter-exit');
+                        }, 220);
+                    }
+                }
+            });
+            const syncColumns = () => {
+                if (transitionToken !== filterTransitionToken) return;
+                projectColumns.forEach((column) => {
+                    const visibleCards = [...column.querySelectorAll('.project-card:not([hidden])')];
+                    column.hidden = visibleCards.length === 0;
+                    column.classList.toggle('is-single', visibleCards.length === 1);
+                });
+            };
+            syncColumns();
+            if (!reducedMotion.matches) setTimeout(syncColumns, 230);
+            projectViewport.scrollLeft = 0;
+            updateProjectProgress();
+            queueProjectReveal();
+        };
+        projectFilterButtons.forEach((button) => {
+            button.addEventListener('click', () => applyProjectFilter(button.dataset.projectFilter));
+        });
         const portfolioView = document.getElementById('portfolio-view');
         const libraryView = document.getElementById('library-view');
         let showingLibrary = false;
@@ -487,6 +623,7 @@
             projectViewport.scrollBy({ left: event.key === 'ArrowRight' ? step : -step, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
         });
         updateProjectProgress();
+        applyProjectFilter('available');
 
         const projectDialog = document.getElementById('project-dialog');
         const dialogStatus = document.getElementById('dialog-status');
@@ -507,6 +644,10 @@
             grid: {
                 purpose: 'A Windows multiplayer game where players explore a grid, find hidden items and flags, and compete or cooperate across a network.',
                 builtWith: 'Python and Tkinter for the desktop interface, plus socket networking for multiplayer sessions.'
+            },
+            war: {
+                purpose: 'A planned strategy game where different shapes battle for control of the play area. The rules, game modes, and visual style will be developed as the project takes shape.',
+                builtWith: 'Planned with Python, with the interface and game logic to be selected during development.'
             }
         };
         const dialogOpen = document.getElementById('dialog-open');
@@ -563,29 +704,39 @@
             });
         });
 
+        const openProjectDialog = (card) => {
+            const status = card.querySelector('.project-status');
+            dialogStatus.textContent = status.textContent;
+            dialogStatus.className = status.className;
+            dialogTitle.textContent = card.querySelector('h3').textContent;
+            dialogDescription.textContent = card.dataset.description || card.querySelector('p').textContent;
+            const details = projectDetails[card.dataset.gallery];
+            dialogDetails.hidden = !details;
+            dialogPurpose.textContent = details?.purpose || '';
+            dialogBuiltWith.textContent = details?.builtWith || '';
+            showProjectGallery(card);
+            dialogOpen.hidden = !card.dataset.href;
+            if (card.dataset.href) dialogOpen.href = card.dataset.href;
+            else dialogOpen.removeAttribute('href');
+            dialogOpen.target = card.dataset.view === 'library' ? '_self' : '_blank';
+            dialogDownload.hidden = !card.dataset.download;
+            if (card.dataset.download) dialogDownload.href = card.dataset.download;
+            else dialogDownload.removeAttribute('href');
+            projectDialog.showModal();
+            dialogGallery.scrollLeft = galleryStep();
+            updateGalleryDots();
+        };
+
         projectViewport.querySelectorAll('.project-card').forEach((card) => {
             card.addEventListener('click', () => {
                 if (dragged) return;
-                const status = card.querySelector('.project-status');
-                dialogStatus.textContent = status.textContent;
-                dialogStatus.className = status.className;
-                dialogTitle.textContent = card.querySelector('h3').textContent;
-                dialogDescription.textContent = card.dataset.description || card.querySelector('p').textContent;
-                const details = projectDetails[card.dataset.gallery];
-                dialogDetails.hidden = !details;
-                dialogPurpose.textContent = details?.purpose || '';
-                dialogBuiltWith.textContent = details?.builtWith || '';
-                showProjectGallery(card);
-                dialogOpen.hidden = !card.dataset.href;
-                if (card.dataset.href) dialogOpen.href = card.dataset.href;
-                else dialogOpen.removeAttribute('href');
-                dialogOpen.target = card.dataset.view === 'library' ? '_self' : '_blank';
-                dialogDownload.hidden = !card.dataset.download;
-                if (card.dataset.download) dialogDownload.href = card.dataset.download;
-                else dialogDownload.removeAttribute('href');
-                projectDialog.showModal();
-                dialogGallery.scrollLeft = galleryStep();
-                updateGalleryDots();
+                openProjectDialog(card);
+            });
+        });
+        document.querySelectorAll('.project-list-button[data-project-target]').forEach((button) => {
+            button.addEventListener('click', () => {
+                const card = document.getElementById(button.dataset.projectTarget);
+                if (card) openProjectDialog(card);
             });
         });
 
@@ -683,4 +834,5 @@
         }, true);
     </script>
 </body>
+
 </html>

@@ -141,19 +141,24 @@ html.initial-library #library-view[hidden] { display: block; }
     color: #777;
 }
 
-.container li a {
-    display: inline-block;
+.library-main .container li > a {
+    display: block;
+    width: calc(100% + 20px);
+    margin-left: -10px;
+    padding: 7px 10px;
+    box-sizing: border-box;
     border-radius: 4px;
     color: #273d58;
     text-decoration: none;
-    transition: color .2s ease, transform .2s ease;
+    transition: color .2s ease, background-color .2s ease, box-shadow .2s ease, transform .2s ease;
 }
 
-.container li a:hover,
-.container li a:focus-visible {
+.library-main .container li > a:hover,
+.library-main .container li > a:focus-visible {
     color: #111;
-    text-decoration: underline;
-    transform: translateX(4px);
+    background: #fff;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, .12);
+    transform: translateY(-3px);
 }
 
 .container li a:focus-visible,
@@ -173,6 +178,32 @@ html.initial-library #library-view[hidden] { display: block; }
     justify-content: space-between;
     gap: 8px;
     color: #333;
+}
+
+.project-list-button {
+    display: block;
+    width: 100%;
+    padding: 5px 0;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.project-list-button:hover,
+.project-list-button:focus-visible {
+    background: #f0f2f5;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, .12);
+    transform: translateY(-3px);
+}
+
+.project-list-button:focus-visible {
+    outline: 3px solid #222;
+    outline-offset: 3px;
 }
 
 .project-badge {
@@ -219,6 +250,7 @@ html.initial-library #library-view[hidden] { display: block; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .container li a { transition: none; }
+    .container li a,
+    .project-list-button { transition: none; }
     .view-entering { animation: none; }
 }
